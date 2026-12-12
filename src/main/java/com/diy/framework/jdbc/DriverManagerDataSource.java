@@ -1,4 +1,4 @@
-package com.diy.jdbc;
+package com.diy.framework.jdbc;
 
 import java.sql.Connection;
 import java.sql.DriverManager;
