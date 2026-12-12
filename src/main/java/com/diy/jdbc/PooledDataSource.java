@@ -1,4 +1,4 @@
-package com.diy.app.datasource;
+package com.diy.jdbc;
 
 import java.lang.reflect.InvocationTargetException;
 import java.lang.reflect.Proxy;

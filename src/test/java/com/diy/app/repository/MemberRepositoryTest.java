@@ -1,7 +1,7 @@
 package com.diy.app.repository;
 
 import com.diy.app.Member;
-import com.diy.app.datasource.DataSource;
+import com.diy.jdbc.DataSource;
 import com.diy.framework.context.ApplicationContext;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
